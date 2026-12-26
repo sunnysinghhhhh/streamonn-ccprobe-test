@@ -1,0 +1,28 @@
+[
+  {
+    "name": "CcProbe",
+    "internalName": "CcProbe",
+    "version": 1,
+    "apiVersion": 1,
+    "url": "https://raw.githubusercontent.com/sunnysinghhhhh/streamonn-ccprobe-test/main/ccprobe_plugin.cs3",
+    "status": 1,
+    "description": "Clean headless Creative Commons ABI probe",
+    "tvTypes": ["Movie", "Cartoon"],
+    "language": "en",
+    "fileSize": 4575,
+    "fileHash": "sha256-875be18daf0aa0fc476f0047e4664f9f797402904f83cb9d9183a28a0a232684"
+  },
+  {
+    "name": "CcProbeLinkageError",
+    "internalName": "CcProbeLinkageError",
+    "version": 1,
+    "apiVersion": 1,
+    "url": "https://raw.githubusercontent.com/sunnysinghhhhh/streamonn-ccprobe-test/main/ccprobe_linkage_error.cs3",
+    "status": 1,
+    "description": "Negative rollback fixture",
+    "tvTypes": ["Movie"],
+    "language": "en",
+    "fileSize": 4712,
+    "fileHash": "sha256-55e2003a1f2c6b222ee88e30d8ce4121cc2dbc8d1d6b838fb9580f8b7dcc0ff7"
+  }
+]
