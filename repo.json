@@ -1,0 +1,8 @@
+{
+  "name": "StreamOnn CcProbe Test",
+  "description": "Temporary HTTPS test repo for Phase 04M Stage A verification",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/sunnysinghhhhh/streamonn-ccprobe-test/main/plugins.json"
+  ]
+}
